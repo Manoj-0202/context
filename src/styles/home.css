@@ -1,0 +1,78 @@
+
+
+
+
+
+
+
+
+/* Hero Section */
+.hero-container {
+  padding-top: 120px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.subtext {
+  color: #444;
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 1rem auto;
+}
+
+/* Get Started Button */
+.get-started-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.2rem;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  border: none;
+  border-radius: 50px;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.get-started-btn:hover {
+  box-shadow: 0 4px 20px rgba(255, 122, 142, 0.4);
+}
+
+/* Features Grid */
+.features-grid {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ff6f91;
+}
+
+.feature-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  color: #555;
+}

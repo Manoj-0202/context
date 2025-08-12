@@ -1,0 +1,125 @@
+.start-learning-container {
+  padding-top: 100px;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.page-subtext {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.learning-card {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.learning-card:nth-child(2) {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+}
+
+.learning-card:nth-child(3) {
+  background: linear-gradient(135deg, #fddb92, #d1fdff);
+}
+
+.learning-card:nth-child(4) {
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+}
+
+.learning-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.learning-card h3 {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.learning-card p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.file-name {
+  font-size: 0.9rem;
+  color: #222;
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.upload-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.card-btn,
+.upload-btn {
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-btn:hover,
+.upload-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+}
+
+/* Mobile optimizations */
+@media (max-width: 600px) {
+  .page-title {
+    font-size: 1.8rem;
+  }
+
+  .page-subtext {
+    font-size: 0.9rem;
+  }
+
+  .learning-card {
+    padding: 1.5rem;
+  }
+
+  .card-icon {
+    font-size: 2rem;
+  }
+
+  .learning-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .learning-card p {
+    font-size: 0.85rem;
+  }
+}
